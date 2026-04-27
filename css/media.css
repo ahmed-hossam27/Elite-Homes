@@ -1,0 +1,165 @@
+/* ==================== NAVBAR ================== */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    height: auto;
+  }
+
+  .nav-link-custom {
+    height: auto;
+    padding: 0.65rem 0.5rem !important;
+  }
+
+  .nav-link-custom::after {
+    display: none;
+  }
+
+  .mega-dropdown {
+    width: 100% !important;
+    left: 0 !important;
+    border-radius: 8px !important;
+    padding: 1rem;
+  }
+
+  .mega-col {
+    padding: 0.5rem 0;
+  }
+
+  .navbar {
+    overflow: visible;
+  }
+
+  .navbar-collapse {
+    position: absolute;
+    top: 69px;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    padding: 0.5rem 1rem 5rem;
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+    gap: 200px;
+  }
+}
+
+/* ==================== HERO SECTION ================== */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 100px 0 60px;
+    min-height: auto;
+  }
+  .hero-title {
+    font-size: 2rem;
+  }
+  .search-card {
+    padding: 1.5rem;
+  }
+  .stat-number {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 1.75rem;
+  }
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+  .stat-item {
+    padding: 0.5rem 0.25rem;
+  }
+  .stat-number {
+    font-size: 1.1rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+  }
+}
+
+/* ==================== FEATURED PROPERTIES SECTION =================== */
+@media (max-width: 991.98px) {
+  .featured-section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .card-img-wrap {
+    height: 190px;
+  }
+  .card-price {
+    font-size: 1.1rem;
+  }
+}
+
+/* ======================== SERVICES SECTION ======================= */
+@media (max-width: 991.98px) {
+  .services-section {
+    padding: 60px 0;
+  }
+  .service-panel-title {
+    font-size: 1.3rem;
+  }
+  .service-img {
+    height: 260px;
+  }
+  .service-stat-badge {
+    bottom: -15px;
+    left: 10px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .services-tab-btn {
+    padding: 10px 14px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  #tab-selling .service-stat-badge,
+  #tab-investing .service-stat-badge {
+    right: 10px;
+    left: auto;
+  }
+}
+
+/* ======================= TESTIMONIALS SECTION ========================= */
+@media (max-width: 767.98px) {
+  .testimonials-section {
+    padding: 60px 0 80px;
+  }
+  .testi-carousel {
+    padding: 0 50px;
+    max-width: 100%;
+  }
+  .testi-card {
+    padding: 1.8rem 1.5rem;
+  }
+}
+
+/* ====================== FAQ SECTION =============================== */
+@media (max-width: 767.98px) {
+  .faq-section {
+    padding: 60px 0;
+  }
+  .faq-btn {
+    font-size: 0.88rem !important;
+    padding: 1rem 1.2rem !important;
+  }
+}
+
+/* ======================== CONTACT SECTION ======================== */
+@media (max-width: 991.98px) {
+  .contact-section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .contact-form-card,
+  .contact-details-card {
+    padding: 1.3rem;
+  }
+}
